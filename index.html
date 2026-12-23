@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Video Background Hero</title>
+    <meta name="description" content="Explore the world with our video hero.">
+    <meta name="author" content="MetaSkillGroup">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.6.0/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="hero" id="hero">
+
+        <video id="video" autoplay muted loop playsinline
+        poster="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1920&q=80">
+            <source src="https://videos.pexels.com/video-files/9806390/9806390-hd_1920_1080_25fps.mp4" type="video/mp4">
+        </video>
+
+        <div class="overlay"></div>
+
+        <div class="content">
+            <p>DISCOVER THE EXTRAORDINARY</p>
+            <h1>Explore Beyond<br>What You Know.</h1>
+            <p>Discover new places and experience the beauty of the world.</p>
+            <a href="#discover">Discover More <i class="ri-arrow-right-up-line"></i></a>
+        </div>
+
+        <a href="#discover" class="scroll">SCROLL DOWN ↓</a>
+
+        <div class="controls">
+            <button id="playBtn" aria-label="Pause video" title="Pause video">
+                <i class="ri-pause-fill"></i>
+            </button>
+            <button id="muteBtn" aria-label="Unmute video" title="Unmute video">
+                <i class="ri-volume-mute-fill"></i>
+            </button>
+        </div>
+
+    </section>
+
+    <section class="discover" id="discover">
+        <h2>Your Next Journey Begins Here.</h2>
+        <p>Explore new places and create unforgettable memories.</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
